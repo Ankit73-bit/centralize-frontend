@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* AG Grid custom styles */
+.ag-theme-alpine {
+  --ag-font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu,
+    Cantarell, "Helvetica Neue", sans-serif;
+  --ag-font-size: 14px;
+  --ag-header-height: 40px;
+  --ag-row-height: 32px;
+  --ag-border-color: #e5e7eb;
+  --ag-header-background-color: #f9fafb;
+  --ag-odd-row-background-color: #ffffff;
+  --ag-header-foreground-color: #111827;
+  --ag-selected-row-background-color: #dbeafe;
+  --ag-range-selection-background-color: #bfdbfe;
+}
+
+/* Custom scrollbar for better look */
+.ag-theme-alpine ::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+.ag-theme-alpine ::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.ag-theme-alpine ::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 6px;
+}
+
+.ag-theme-alpine ::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
